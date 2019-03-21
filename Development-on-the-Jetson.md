@@ -1,0 +1,1 @@
+* The Jetson has login credentials as follows: username - `ubuntu`, password - `ubuntu` 
